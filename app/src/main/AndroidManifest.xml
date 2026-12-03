@@ -12,7 +12,7 @@
         android:supportsRtl="true"
         android:theme="@style/Theme.UD07CPHRM">
         <activity
-            android:name=".MainActivity"
+            android:name=".PeliculaActivity"
             android:exported="true"
             android:windowSoftInputMode="adjustResize">
             <intent-filter>
